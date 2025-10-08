@@ -19,6 +19,7 @@ CREATE USER aashish WITH PASSWORD 'securepass';
 
 -- Equivalent form
 CREATE ROLE aashish LOGIN PASSWORD 'securepass';
+```
 
 ## Key takeaway:
  Every user is a role, but not every role is a user. In production, you often create group roles (e.g., developers, read_only, admins) and then assign user roles (actual people or services) to them.
