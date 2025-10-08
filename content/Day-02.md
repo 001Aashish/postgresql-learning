@@ -1,4 +1,4 @@
-# Day 4 — Schemas, Privileges, and Ownership in PostgreSQL
+# Day 2 — Schemas, Privileges, and Ownership in PostgreSQL
 
 Today was less about writing SQL and more about **understanding the ecosystem around it**.  
 I learned how PostgreSQL organizes data using **schemas**, how **privileges** control what a role can do, and why **ownership** matters in real‑world databases.
