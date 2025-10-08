@@ -5,7 +5,7 @@ I learned how PostgreSQL organizes data using **schemas**, how **privileges** co
 
 ---
 
-## 🔑 Key Learnings
+##  Key Learnings
 
 ### 1. Why My Table Didn’t Get Created
 I tried creating a new table `men`, but it failed.  
